@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agent-sandbox": {
+      "url": "https://sandbox.synura.dev/mcp"
+    }
+  }
+}
